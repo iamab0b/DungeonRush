@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ea6eaa9c5dc28946b7441d9fb1184ec, type: 3}
+  m_Name: SkeletonBossHead
+  m_EditorClassIdentifier: 
+  name: Head of SkeletonBoss
+  description: One of the heads of boss
+  atkDamage: 15
+  atkCooldown: 2
+  atkStartup: 1
+  atkRange: 18
+  detectRange: 50
+  health: 1
+  maxhealth: 0
+  movementSpeed: 0
+  attackType: {fileID: 11400000, guid: 4be5dfa80a28da84586b20f2a5249873, type: 2}
+  target: Player
+  value: 0
+  soundAttack: {fileID: 0}
+  soundDamage: {fileID: 0}
+  volume: 0.25

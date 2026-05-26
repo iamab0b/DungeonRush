@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18022d93ecb27ff498ba6f74533343bf, type: 3}
+  m_Name: AllyMeleeAttack
+  m_EditorClassIdentifier: 
+  name: AllyMelee
+  description: Attack for ally
+  speed: 0
+  lifetime: 0.2
+  size: 16
+  spawnRange: 5
+  projectile: {fileID: 1665784335431544298, guid: 83d731eed579ad44f85e452ff5f257ee, type: 3}
+  directions:
+  - {x: 0, y: 0}

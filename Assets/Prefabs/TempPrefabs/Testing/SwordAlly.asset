@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d9c2b041bf24bd42b838da96b4e62eb, type: 3}
+  m_Name: SwordAlly
+  m_EditorClassIdentifier: 
+  name: AllyMelee
+  description: Test
+  atkDamage: 20
+  atkCooldown: 1
+  atkRange: 4
+  detectRange: 1000
+  health: 100
+  maxhealth: 100
+  movementSpeed: 6
+  attackType: {fileID: 11400000, guid: 1c147ee93adda624e9f77c4fa08f5b8a, type: 2}
+  target: Tower
+  value: 0
+  soundAttack: {fileID: 8300000, guid: 143626b2fb40846ea8d898b01e0fd3ce, type: 3}
+  soundDamage: {fileID: 8300000, guid: 8dae8177363f443d69d3fada75c17718, type: 3}
+  volume: 0.25

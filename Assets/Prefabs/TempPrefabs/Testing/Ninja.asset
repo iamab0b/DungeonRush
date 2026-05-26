@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ea6eaa9c5dc28946b7441d9fb1184ec, type: 3}
+  m_Name: Ninja
+  m_EditorClassIdentifier: 
+  name: Ninja
+  description: Fast Attacking low damage 3 shurikens
+  atkDamage: 10
+  atkCooldown: 0.5
+  atkStartup: 0.5
+  atkRange: 6
+  detectRange: 25
+  health: 100
+  maxhealth: 100
+  movementSpeed: 6
+  attackType: {fileID: 11400000, guid: 6c6da7b305d0da34ca9628df5ace5d78, type: 2}
+  target: Player
+  value: 20
+  soundAttack: {fileID: 0}
+  soundDamage: {fileID: 0}
+  volume: 0.25

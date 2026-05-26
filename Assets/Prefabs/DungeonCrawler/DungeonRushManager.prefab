@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4217088616813683803
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8702801077067577494}
+  - component: {fileID: 6281871542231638368}
+  - component: {fileID: 5452666987856668951}
+  m_Layer: 0
+  m_Name: DungeonRushManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8702801077067577494
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4217088616813683803}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6281871542231638368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4217088616813683803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c92631c67c3c227458e59979eb1c7bb1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  player: {fileID: 0}
+  roomsRoot: {fileID: 0}
+  doorPrefab: {fileID: 8601731887567988494, guid: 3ba5555e10a33ca46bc309148d77ff55, type: 3}
+  puzzleDoorPrefab: {fileID: 8601731887567988494, guid: 3472af533474b014f99dc5240cfcd4d2, type: 3}
+  rewardDoorPrefab: {fileID: 8601731887567988494, guid: aa6e48fbdb1483c49a8ee5f311f25a95, type: 3}
+  miniBossDoorPrefab: {fileID: 8601731887567988494, guid: aace91edcf31fba4b84ceea2546b8bfd, type: 3}
+  bossDoorPrefab: {fileID: 8601731887567988494, guid: beee4ba6fa4826749905971797800fc5, type: 3}
+  exitDoorPrefab: {fileID: 8601731887567988494, guid: 75ed9bd6bb0ae9640ad3da318692d3d8, type: 3}
+  startRoom: {fileID: 11400000, guid: efd45c791cfcc2b43873cb9c67d95fae, type: 2}
+  bossRoom: {fileID: 11400000, guid: 866c3f0f9e08b9a4d806f6c397ec4657, type: 2}
+  roomPool:
+  - {fileID: 11400000, guid: 1d1b3c34c3a1a6e46800403518bd4cdd, type: 2}
+  - {fileID: 11400000, guid: 1391e069df3c4ed409459f066292f091, type: 2}
+  - {fileID: 11400000, guid: 8d480274defd4a249aae59d075791f1e, type: 2}
+  - {fileID: 11400000, guid: 2111a934ac1caa240b4837040cf0a9f0, type: 2}
+  - {fileID: 11400000, guid: 618c2f01569352e49af47d55bc6198bf, type: 2}
+  - {fileID: 11400000, guid: f3f6395dff7093c459c37a18703f2f03, type: 2}
+  roomsBeforeBoss: 2
+  roomCompleteClip: {fileID: 8300000, guid: adca8ba319da0084bab7a81ce049c3fd, type: 3}
+  doorEnterClip: {fileID: 8300000, guid: b347216725a6f5c43bff834775e2b2ec, type: 3}
+--- !u!114 &5452666987856668951
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4217088616813683803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39306f9417d664a43bea397b278f8c4b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  descruiptionUI: {fileID: 0}
+  m: {fileID: 0}
+  cm: {fileID: 0}
+  ghb: {fileID: 0}
+  PlayerUI: {fileID: 0}

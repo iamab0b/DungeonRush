@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ea6eaa9c5dc28946b7441d9fb1184ec, type: 3}
+  m_Name: MiniBoss
+  m_EditorClassIdentifier: 
+  name: MiniBoss
+  description: MiniBoss Slow
+  atkDamage: 25
+  atkCooldown: 1
+  atkStartup: 0.5
+  atkRange: 8
+  detectRange: 25
+  health: 500
+  maxhealth: 500
+  movementSpeed: 2
+  attackType: {fileID: 11400000, guid: eb566094cca59224bb0a2f09ab8b6c34, type: 2}
+  target: Player
+  value: 50
+  soundAttack: {fileID: 8300000, guid: f25cf68fda63648efac65de88d215c5e, type: 3}
+  soundDamage: {fileID: 8300000, guid: 8aed3c178a97b4319abeb487296afcb4, type: 3}
+  volume: 0.25

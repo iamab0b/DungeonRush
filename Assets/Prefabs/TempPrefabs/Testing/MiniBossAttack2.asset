@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18022d93ecb27ff498ba6f74533343bf, type: 3}
+  m_Name: MiniBossAttack2
+  m_EditorClassIdentifier: 
+  name: PumpkinAttack
+  description: small pumpkin attacks
+  speed: 8
+  lifetime: 3
+  size: 8
+  spawnRange: 1
+  projectile: {fileID: 7952847329643795898, guid: 7d64332b0563a9e4192cfd7529d8875f, type: 3}
+  directions:
+  - {x: 0, y: 0}

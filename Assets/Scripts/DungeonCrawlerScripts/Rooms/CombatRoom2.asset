@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 365c8db2380af1f409c7621f1408069d, type: 3}
+  m_Name: CombatRoom2
+  m_EditorClassIdentifier: 
+  roomName: CombatRoom
+  type: 0
+  roomPrefab: {fileID: 2465161560866381600, guid: 85a9db59ef1e1bb43b38bc1aebeae88f, type: 3}
+  enemyPrefabs:
+  - {fileID: 3928438530592588871, guid: 745852da7b8a6e4409dceec28654fe72, type: 3}
+  - {fileID: 7166477523035108824, guid: d49b53d9002c0d04e812eb6cd9617f1f, type: 3}
+  enemyCount: 8
+  spawnDuration: 16
+  maxTimer: 60
+  minTimer: 30
+  reducePerRun: 10
+  puzzleCompletions: 0

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ea6eaa9c5dc28946b7441d9fb1184ec, type: 3}
+  m_Name: BigBox
+  m_EditorClassIdentifier: 
+  name: BigBox
+  description: Big box that is tall and menacing.
+  atkDamage: 10
+  atkCooldown: 2
+  atkStartup: 1
+  atkRange: 10
+  detectRange: 30
+  health: 100
+  maxhealth: 100
+  movementSpeed: 2
+  attackType: {fileID: 11400000, guid: de712a0ec407e4a4b91f0c4c9c7e02bb, type: 2}
+  target: Player
+  value: 20
+  soundAttack: {fileID: 8300000, guid: 25ed1e2c68d844e4b8da97dc2bfd1d03, type: 3}
+  soundDamage: {fileID: 8300000, guid: 8aed3c178a97b4319abeb487296afcb4, type: 3}
+  volume: 0.25

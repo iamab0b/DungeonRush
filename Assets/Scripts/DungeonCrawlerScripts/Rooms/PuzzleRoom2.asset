@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 365c8db2380af1f409c7621f1408069d, type: 3}
+  m_Name: PuzzleRoom2
+  m_EditorClassIdentifier: 
+  roomName: PuzzleRoom2
+  type: 1
+  roomPrefab: {fileID: 2465161560866381600, guid: b9ef5d1566e7d0447a5fc92e91e5548d, type: 3}
+  enemyPrefabs: []
+  enemyCount: 0
+  spawnDuration: 8
+  maxTimer: 60
+  minTimer: 30
+  reducePerRun: 10
+  puzzleCompletions: 0

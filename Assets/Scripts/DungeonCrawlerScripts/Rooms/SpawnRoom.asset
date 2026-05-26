@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 365c8db2380af1f409c7621f1408069d, type: 3}
+  m_Name: SpawnRoom
+  m_EditorClassIdentifier: 
+  roomName: SpawnRoom
+  type: 5
+  roomPrefab: {fileID: 2465161560866381600, guid: 3a29711191fab194d928b1eb9f225351, type: 3}
+  enemyPrefabs: []
+  enemyCount: 0
